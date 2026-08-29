@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAC Weight Room | Cairo American College</title>
+    <meta
+      name="description"
+      content="Student guide to the Cairo American College gym: Technogym equipment, beginner lifting advice, and weight room rules."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#top">
+          <img src="assets/logo-inverted.png" alt="Cairo American College" />
+          <span class="logo-text">
+            <strong>WEIGHT ROOM</strong>
+            <span>Student Guide</span>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          ☰
+        </button>
+        <nav class="nav">
+          <a href="#equipment">Equipment</a>
+          <a href="#advice">Advice</a>
+          <a href="#rules">Rules</a>
+          <a class="ghost-btn" href="https://www.cacegypt.org/" target="_blank" rel="noreferrer">School Site</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="kicker">Cairo American College</p>
+          <h1>WEIGHT ROOM</h1>
+          <p>Train Hard · Train Smart · Respect the Space</p>
+        </div>
+        <a class="scroll-hint" href="#equipment" aria-label="Scroll to equipment">⌄</a>
+      </section>
+
+      <section class="section" id="equipment">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">All Technogym</p>
+            <h2>Available Equipment</h2>
+            <p>
+              Machines, free weights, cardio, and accessories in the CAC gym.
+              Where listed, primary and secondary muscles reflect the main movement pattern.
+            </p>
+          </div>
+
+          <div class="filters">
+            <button class="filter-btn is-active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="weightlifting" type="button">Weightlifting</button>
+            <button class="filter-btn" data-filter="cardio" type="button">Cardio</button>
+            <button class="filter-btn" data-filter="misc" type="button">Miscellaneous</button>
+            <input
+              class="search"
+              id="equipment-search"
+              type="search"
+              placeholder="Search machines or muscles"
+            />
+          </div>
+
+          <div class="grid" id="equipment-grid"></div>
+          <p class="empty" id="empty-state">No equipment matches that search.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="advice">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">For Beginners</p>
+            <h2>General Lifting Advice</h2>
+            <p>
+              Start here if you are new to the weight room. Ask a coach, teacher,
+              or experienced student when something is unclear.
+            </p>
+          </div>
+          <div class="advice-grid">
+            <article class="advice-card">
+              <h3>Safety and Technique</h3>
+              <ul>
+                <li>Learn proper form before adding weight.</li>
+                <li>Watch tutorials, and ask the coach, teachers, or more experienced students.</li>
+                <li>Always use spotters or safety pins/racks when attempting heavy lifts, especially bench press and squats.</li>
+                <li>Never sacrifice form for weight.</li>
+                <li>Keep movements controlled and breathe throughout each rep.</li>
+              </ul>
+            </article>
+            <article class="advice-card">
+              <h3>Progression</h3>
+              <ul>
+                <li>Start light and progress gradually — small weight increases every few sessions.</li>
+                <li>Follow the principle of progressive overload.</li>
+                <li>Always aim for consistency.</li>
+              </ul>
+            </article>
+            <article class="advice-card">
+              <h3>Gym Etiquette</h3>
+              <ul>
+                <li>Re-rack weights and wipe down equipment after use.</li>
+                <li>Don’t hog equipment during busy periods — the room can get cramped.</li>
+                <li>Ask before giving advice or spotting someone you don’t know.</li>
+              </ul>
+            </article>
+            <article class="advice-card">
+              <h3>Recovery</h3>
+              <ul>
+                <li>Prioritize sleep (aim for about 8 hours).</li>
+                <li>Stay hydrated before, during, and after training.</li>
+                <li>Prioritize protein and overall calories (~2000 is a general threshold).</li>
+                <li>Don’t skip rest days.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section rules-section" id="rules">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">Respect the Space</p>
+            <h2>Gym Rules</h2>
+            <p>These are the posted CAC gym rules. Violations may result in loss of gym privileges.</p>
+          </div>
+          <div class="rules-grid" id="rules-grid"></div>
+          <div class="rules-footer">
+            <div>
+              <strong>Respect the Space</strong>
+              <strong>Respect Each Other</strong>
+            </div>
+            <span>Violations may result in loss of gym privileges</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2>CAC Weight Room</h2>
+            <p>
+              A student-built guide for the Cairo American College gym.
+              This is not the official school website.
+            </p>
+          </div>
+          <div>
+            <h3>Campus</h3>
+            <p>1 Midan Digla, Maadi<br />Cairo, Egypt</p>
+          </div>
+          <div>
+            <h3>More from CAC</h3>
+            <p><a href="https://www.cacegypt.org/campus-life/athletics">Athletics</a></p>
+            <p><a href="https://www.cacegypt.org/">cacegypt.org</a></p>
+          </div>
+        </div>
+        <div class="copyright">
+          <span>© Cairo American College. Student gym resource.</span>
+          <span>Learn, explore, and have fun.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
